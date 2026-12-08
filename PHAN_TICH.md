@@ -32,6 +32,6 @@
 | Chức năng | Big-O thời gian | Lý do |
 |---|---|---|
 | 1. Xem danh sách & tổng tiền| O(n)| Duyệt hết n đơn để in và cộng tiền|
-| 2. Thêm đơn mới| O(n)| Duyệt tối đa $n$ đơn để kiểm tra trùng mã trước khi thêm|
+| 2. Thêm đơn mới| O(n)| Duyệt tối đa n đơn để kiểm tra trùng mã trước khi thêm|
 | 3. Tra cứu đơn theo mã| O(n)| Tìm tuần tự từ đầu đến cuối; xấu nhất kiểm tra n đơn|
 | 4. Đếm đơn theo quận| O(n)| Duyệt hết n đơn để đếm theo quận|
